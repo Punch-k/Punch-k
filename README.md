@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="Prapanch Kokkalemada: operations and strategy, category performance, supply planning" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1300&color=8C7350&center=true&vCenter=true&width=640&lines=Michigan+State+MBA+(Supply+Chain)+%C2%B7+2026;Demand+planning+Vendor+Management+%C2%B7+S%26OP+%C2%B7+Procurement Operations;Build+the+IBP+Tools+Ops+Teams+Require" alt="Michigan State MBA in supply chain. Demand planning, S&OP and procurement. I build the tools I wish ops teams had."/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1300&color=8C7350&center=true&vCenter=true&width=820&lines=Michigan+State+MBA+(Supply+Chain)+%C2%B7+2026;Demand+Planning+%C2%B7+Vendor+Management+%C2%B7+S%26OP+%C2%B7+Procurement+Operations;Build+the+IBP+Tools+Ops+Teams+Require" alt="Michigan State MBA (Supply Chain), 2026. Demand Planning, Vendor Management, S&amp;OP and Procurement Operations. Build the IBP Tools Ops Teams Require."/>
 
 <a href="https://punch-k.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-03162D?style=for-the-badge" alt="Portfolio"/></a>&nbsp;<a href="https://www.linkedin.com/in/prapanchkokkalemada/"><img src="https://img.shields.io/badge/LinkedIn-554226?style=for-the-badge" alt="LinkedIn"/></a>
 
