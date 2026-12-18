@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.webp" alt="Prapanch Kokkalemada: supply chain, procurement and program management" width="100%"/>
+<img src="assets/banner.svg" alt="Prapanch Kokkalemada: operations and strategy, category performance, supply planning" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1300&color=8C7350&center=true&vCenter=true&width=640&lines=Michigan+State+MBA+(Supply+Chain)+%C2%B7+2026;Demand+planning+%C2%B7+S%26OP+%C2%B7+procurement;I+build+the+tools+I+wish+ops+teams+had" alt="Michigan State MBA in supply chain. Demand planning, S&OP and procurement. I build the tools I wish ops teams had."/>
 
